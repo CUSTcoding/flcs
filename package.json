@@ -1,0 +1,9 @@
+{
+  "name": "FEIRCA",
+  "version": "1.0.0",
+  "description": "Plataforma digital do FÓRUM ESTUDANTIL PARA INCLUSÃO, REPRESENTAÇÃO E CONEXÃO ACADÊMICA (FEIRCA), que integra o site oficial institucional, uma biblioteca virtual educacional e um sistema seguro de denúncias anônimas voltado para o ambiente escolar.",
+  "keywords": [],
+  "author": "@CUSTcodingX",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.0"
+}
